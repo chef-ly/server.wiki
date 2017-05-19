@@ -1,4 +1,5 @@
 # Welcome to the Chef-ly wiki!
+![ic_launcher](https://cloud.githubusercontent.com/assets/22488070/26264942/58529500-3ca4-11e7-9c22-3a3a1b9fc595.png)
 
 Chef.ly is a voice-activated mobile application that specializes in guiding users through cooking recipes. This application is meant for home cooks and amateur chefs who tend to work off of recipes found online or in books. Because of Chef.ly’s ability to communicate with users via voice commands, the cooking experience will be cleaner, easier, and more efficient.
 
