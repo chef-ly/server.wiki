@@ -1,3 +1,9 @@
-Welcome to the server wiki!
+# Welcome to the Chef-ly wiki!
 
-<p>This is a test paragraph in the wiki.</p>
+Chef.ly is a voice-activated mobile application that specializes in guiding users through cooking recipes. This application is meant for home cooks and amateur chefs who tend to work off of recipes found online or in books. Because of Chef.ly’s ability to communicate with users via voice commands, the cooking experience will be cleaner, easier, and more efficient.
+
+## Download the app from GooglePlay: 
+To download the app have to register first on our website:
+http://www.chef-ly.com
+Then download the app from GooglePlay:
+https://play.google.com/store/apps/details?id=com.se491.chef_ly.alph
